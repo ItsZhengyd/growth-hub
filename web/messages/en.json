@@ -1,0 +1,183 @@
+{
+  "common": {
+    "siteName": "GrowthHub Marketing Platform",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "share": "Share",
+    "invite": "Invite Friends",
+    "copyLink": "Copy Link",
+    "copied": "Copied!"
+  },
+  "nav": {
+    "home": "Home",
+    "demo": "Product Demo",
+    "activities": "Activities",
+    "referral": "Referral",
+    "rewards": "Rewards",
+    "checkin": "Daily Check-in",
+    "lottery": "Lucky Draw",
+    "conversion": "Conversion Funnel",
+    "abtest": "A/B Testing",
+    "analytics": "Analytics"
+  },
+  "home": {
+    "hero": {
+      "title": "Growth-Driven Full-Stack Marketing Platform",
+      "subtitle": "Activity Center · User Conversion · Referral · SEO · Tracking · A/B Testing",
+      "cta": "Get Started",
+      "secondary": "View Docs"
+    },
+    "features": {
+      "title": "Core Capabilities",
+      "activity": {
+        "title": "Activity Center",
+        "desc": "Lottery, trading competitions, check-in, points system with high-concurrency support"
+      },
+      "conversion": {
+        "title": "Conversion Funnel",
+        "desc": "Full-path optimization from registration to FTD, FTT, and repurchase"
+      },
+      "referral": {
+        "title": "Referral System",
+        "desc": "Invitation system, share links, download guidance with multi-tier rewards"
+      },
+      "seo": {
+        "title": "SSR & SEO",
+        "desc": "Next.js SSR, Sitemap generation, structured data, Core Web Vitals optimization"
+      },
+      "tracking": {
+        "title": "Event Tracking",
+        "desc": "User behavior tracking, funnel analysis, custom events, real-time dashboard"
+      },
+      "abtest": {
+        "title": "A/B Testing",
+        "desc": "Traffic bucketing, multi-variant experiments, statistical significance"
+      }
+    }
+  },
+  "activity": {
+    "title": "Activity Center",
+    "lottery": {
+      "title": "Lucky Wheel",
+      "desc": "Free daily draws, invite friends for extra chances",
+      "spin": "Spin Now",
+      "remaining": "{count} chances left",
+      "won": "Congratulations! You won {prize}!",
+      "noChance": "No chances left today. Invite friends for more"
+    },
+    "checkin": {
+      "title": "Daily Check-in",
+      "desc": "Consecutive check-ins earn increasing rewards. 7-day grand prize awaits!",
+      "btn": "Check In",
+      "done": "Checked in today",
+      "streak": "{days} day streak",
+      "reward": "+{points} points"
+    },
+    "seckill": {
+      "title": "Flash Sale",
+      "desc": "Grab it before it's gone!",
+      "countdown": "Starts in",
+      "grabNow": "Grab Now",
+      "soldOut": "Sold Out",
+      "stock": "{count} left"
+    }
+  },
+  "referral": {
+    "title": "Invite & Earn",
+    "subtitle": "Invite friends to register, both of you get rewards",
+    "myCode": "My Referral Code",
+    "myLink": "My Referral Link",
+    "stats": {
+      "invited": "Invited",
+      "registered": "Registered",
+      "converted": "Converted",
+      "earned": "Total Earned"
+    },
+    "rules": {
+      "title": "Rules",
+      "step1": "Share your exclusive referral link",
+      "step2": "Friend registers and completes first action",
+      "step3": "Both receive corresponding rewards"
+    },
+    "leaderboard": {
+      "title": "Referral Leaderboard",
+      "rank": "Rank",
+      "user": "User",
+      "count": "Invites"
+    }
+  },
+  "conversion": {
+    "title": "User Conversion Funnel",
+    "funnel": {
+      "visit": "Visit",
+      "register": "Register",
+      "ftd": "First Deposit (FTD)",
+      "ftt": "First Transaction (FTT)",
+      "repurchase": "Repurchase"
+    },
+    "onboarding": {
+      "title": "Onboarding",
+      "step1": "Complete Profile",
+      "step2": "Verify Phone",
+      "step3": "First Action",
+      "step4": "Claim Welcome Pack",
+      "progress": "{percent}% Complete"
+    },
+    "modal": {
+      "welcome": "Welcome Back!",
+      "offer": "Limited Offer",
+      "desc": "Complete the following to earn exclusive rewards",
+      "cta": "Join Now"
+    }
+  },
+  "abtest": {
+    "title": "A/B Testing Platform",
+    "create": "Create Experiment",
+    "experiments": "Experiments",
+    "variant": "Variant",
+    "control": "Control",
+    "treatment": "Treatment",
+    "traffic": "Traffic Split",
+    "significance": "Statistical Significance",
+    "confidence": "Confidence",
+    "sampleSize": "Sample Size",
+    "conversionRate": "Conversion Rate",
+    "status": {
+      "running": "Running",
+      "paused": "Paused",
+      "completed": "Completed"
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "realtime": "Real-time",
+    "events": "Event Tracking",
+    "funnel": "Funnel Analysis",
+    "retention": "Retention",
+    "metrics": {
+      "pv": "Page Views",
+      "uv": "Unique Visitors",
+      "bounce": "Bounce Rate",
+      "duration": "Avg. Duration",
+      "conversion": "Conversion Rate"
+    }
+  },
+  "seo": {
+    "title": "SEO Optimization",
+    "description": "GrowthHub is a growth-driven full-stack marketing platform with activity center, conversion funnels, referral system, and A/B testing."
+  },
+  "footer": {
+    "about": "About",
+    "docs": "Documentation",
+    "github": "GitHub",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 GrowthHub. All rights reserved."
+  }
+}

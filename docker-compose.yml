@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  # Go 后端
+  server:
+    build: ./server
+    ports:
+      - "8080:8080"
+    environment:
+      - ENV=development
+      - PORT=8080
+      - REDIS_ADDR=redis:6379
+      - CORS_ORIGIN=http://localhost:3000
+      - JWT_SECRET=growth-hub-dev-secret
+    depends_on:
+      - redis
+
+  # Redis（秒杀库存、限流、排行榜、会话缓存）
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # Next.js 前端（开发模式）
+  # 生产环境部署到 Cloudflare Pages
+  # web:
+  #   build: ./web
+  #   ports:
+  #     - "3000:3000"
+  #   environment:
+  #     - NEXT_PUBLIC_API_URL=http://localhost:8080
+
+volumes:
+  redis_data:
